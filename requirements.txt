@@ -1,6 +1,7 @@
 streamlit
 scikit-learn
-skimage
+scikit-image
+matplotlib
 opencv-python
 pillow
 numpy
